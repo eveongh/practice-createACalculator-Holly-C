@@ -36,16 +36,15 @@ calculator must include functionality to perform the following:
 
     //TODO #1D: Max and min finder for a given set of numbers
     function findMaxandMin(numbers){
+        console.log(`Set of numbers: ${numbers}`);
         return {
-            min: Math.min(numbers),
-            max: Math.max(numbers)
+            min: Math.min(...numbers), //Spread operator '...' means open this 'box' and take everything out. The box in this case, would be the array. 
+            max: Math.max(...numbers)
         };
     }
 
     //TODO #1E: Random number generator within a specified range 
-    function randomNum(min, max) {
-        min = Math.ceil(min);
-        max = Math.floor(max);
+    function randomNum(max,min) {
         return Math.floor(Math.random(min,max)*(max-min)+1);
     }
 
@@ -56,6 +55,15 @@ calculator must include functionality to perform the following:
 
 
 //TODO #2: Test each function with sample inputs to ensure it works as intended.
+
+console.log("Absolute value:",(-4)); //expected result:4
+console.log("Power calculation:",(2,2)); //expected result: 4 
+console.log("Square root:",sqRoot(16)); //expected result: 4
+const numberList = [1,2,3]
+console.log("Finding Max and Min:", findMaxandMin(numberList)); //expected result: max: 3, min:1
+console.log("Random number:", randomNum(5,1)); //expected result: random number between 1 and 5
+console.log("Custom rounding high:", customRounding(4.5)); //expected result:5
+console.log("Custom rounding low:", customRounding(4.3)); //expected result:4
 
 //TODO #3: Combine the individual functions into a single "calculator" program where the user can select an operation and input the required values.
 
