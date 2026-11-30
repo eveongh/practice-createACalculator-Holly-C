@@ -19,6 +19,42 @@ calculator must include functionality to perform the following:
 
 //TODO #1: Write a function for each operation listed above using the Math module.
 
+    //TODO #1A: Absolute value calculation
+    function absVal(num) {
+        return Math.abs(num); //JS built in abs value method
+    }
+
+    //TODO #1B: Power calculation
+    function powerCalc(num,power){
+        return Math.pow(num,power); //JS built in power method
+    }
+
+    //TODO #1C: Square root finder
+    function sqRoot(num) {
+        return Math.sqrt(num); //JS built in sqrt method 
+    }
+
+    //TODO #1D: Max and min finder for a given set of numbers
+    function findMaxandMin(numbers){
+        return {
+            min: Math.min(numbers),
+            max: Math.max(numbers)
+        };
+    }
+
+    //TODO #1E: Random number generator within a specified range 
+    function randomNum(min, max) {
+        min = Math.ceil(min);
+        max = Math.floor(max);
+        return Math.floor(Math.random(min,max)*(max-min)+1);
+    }
+
+    //TODO #1F: Custom rounding - round a number to a specified decimal space
+    function customRounding(num) {
+        return Math.round(num); 
+    }
+
+
 //TODO #2: Test each function with sample inputs to ensure it works as intended.
 
 //TODO #3: Combine the individual functions into a single "calculator" program where the user can select an operation and input the required values.
